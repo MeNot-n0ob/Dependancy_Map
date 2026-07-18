@@ -63,14 +63,12 @@ def launch_scan(filename):
 
 keyword_lines = [
     "Identifies key terms", "from source files.", "",
-    "Reliability: 7/10", "Speed: 9/10", "Safety: 9/10", "",
-    "Returns:", "Detected dependencies", "Library names"
+    "Reliability: 7/10", "Speed: 9/10", "Safety: 9/10"
 ]
 
 os_lines = [
     "Runs the file and", "asks the operating", "system directly.", "",
-    "Reliability: 10/10", "Speed: 5/10", "Safety: 0/10", "",
-    "Returns:", "Complete dependency", "chain"
+    "Reliability: 10/10", "Speed: 5/10", "Safety: 0/10"
 ]
 
 running = True
