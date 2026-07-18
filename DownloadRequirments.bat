@@ -3,7 +3,8 @@ echo Checking and installing required Python packages...
 echo.
 
 :: Only pygame needs to be installed via pip
-pip install pygame
+pip uninstall pygame
+pip install pygame-ce
 
 echo.
 echo Process complete!
